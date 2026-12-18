@@ -2,6 +2,11 @@
 Changelog for package foxglove_compressed_video_transport
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* update README to fix broken CI links
+* Contributors: Bernd Pfrommer
+
 3.0.3 (2026-06-15)
 ------------------
 * bump cmake version and try to fix gtest on humble
