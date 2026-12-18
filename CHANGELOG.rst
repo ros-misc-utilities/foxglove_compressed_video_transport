@@ -2,8 +2,8 @@
 Changelog for package foxglove_compressed_video_transport
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+3.0.4 (2026-12-17)
+------------------
 * update README to fix broken CI links
 * Contributors: Bernd Pfrommer
 
